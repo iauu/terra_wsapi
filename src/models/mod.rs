@@ -28,7 +28,7 @@ pub struct Player {
     #[serde(rename="profilePictureUrl")]
     pub profile_picture_url: String,
     #[serde(rename="slackId")]
-    pub slack_id: String,
+    pub slack_id: Option<String>,
     pub username: String,
     #[serde(rename="velX")]
     pub vel_x: f64,
